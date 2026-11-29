@@ -281,5 +281,7 @@ http://mxonlive.xyz/live/xap/66179.m3u8?e=1791275465&token=25361b3c9ce7637b4a3a5
 http://mxonlive.xyz/live/xap/66189.m3u8?e=1791275465&token=df8f35f2980bb386d4c260e1b50d0ac582c0527e64b8f8b488b49442f73559a5
 #EXTINF:-1 tvg-id="zeeanmolcinema.in" tvg-name="IN | Zee Anmol Cinema" tvg-logo="https://static.epg.best/in/ZeeAnmolCinema.in.png" group-title="INDIAN | MOVIES",IN | Zee Anmol Cinema
 http://mxonlive.xyz/live/xap/66187.m3u8?e=1791275465&token=99fba3d00c144d5cbe9c467ab54c5f28862258302da2d609e9894f9997254b9e
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg" group-title="Live Events",BMW Australian PGA Championship - Day 4 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795966916~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a4e1092afd159f5fad451651578665b790b4b639652e44e92810896c362d2794
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Live Events",2nd Test - Day 3 - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795959832~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d8a833bd145f705b345afb0ec22bdd89370f73a7001fbbed43286150c760ae75
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795966916~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a4e1092afd159f5fad451651578665b790b4b639652e44e92810896c362d2794
