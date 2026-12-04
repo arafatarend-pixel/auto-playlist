@@ -281,5 +281,5 @@ http://mxonlive.xyz/live/xap/66179.m3u8?e=1791275465&token=25361b3c9ce7637b4a3a5
 http://mxonlive.xyz/live/xap/66189.m3u8?e=1791275465&token=df8f35f2980bb386d4c260e1b50d0ac582c0527e64b8f8b488b49442f73559a5
 #EXTINF:-1 tvg-id="zeeanmolcinema.in" tvg-name="IN | Zee Anmol Cinema" tvg-logo="https://static.epg.best/in/ZeeAnmolCinema.in.png" group-title="INDIAN | MOVIES",IN | Zee Anmol Cinema
 http://mxonlive.xyz/live/xap/66187.m3u8?e=1791275465&token=99fba3d00c144d5cbe9c467ab54c5f28862258302da2d609e9894f9997254b9e
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113933973310_DP-World_27_Australian-Open_Day-2_landscape_thumb.jpg" group-title="Live Events",Capital.com Australian Open - Day 2 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120304/Golf_Cap0412/ENG/master.m3u8?hdnea=exp=1796413412~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=82ce24603ef2fe096032b4e9f711479185010d76a4415670992b2c82226d2ec8
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="Live Events",Nedbank Golf Challenge - Day 2 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796420629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=60e00e0b8f175549f677228b34c50a65aec302850f2d73a7a20a8cc8dd276a32
