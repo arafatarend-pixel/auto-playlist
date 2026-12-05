@@ -281,5 +281,3 @@ http://mxonlive.xyz/live/xap/66179.m3u8?e=1791275465&token=25361b3c9ce7637b4a3a5
 http://mxonlive.xyz/live/xap/66189.m3u8?e=1791275465&token=df8f35f2980bb386d4c260e1b50d0ac582c0527e64b8f8b488b49442f73559a5
 #EXTINF:-1 tvg-id="zeeanmolcinema.in" tvg-name="IN | Zee Anmol Cinema" tvg-logo="https://static.epg.best/in/ZeeAnmolCinema.in.png" group-title="INDIAN | MOVIES",IN | Zee Anmol Cinema
 http://mxonlive.xyz/live/xap/66187.m3u8?e=1791275465&token=99fba3d00c144d5cbe9c467ab54c5f28862258302da2d609e9894f9997254b9e
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113969907310_DP-World_27_Australian-Open_Day-3_landscape_thumb.jpg" group-title="Live Events",Capital.com Australian Open - Day 3 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/master.m3u8?hdnea=exp=1796499826~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=36db4d1fbb638586f2ca88cc9bfb2b71ef9db5f2164a0f6b6d7e63eceb54e08c
