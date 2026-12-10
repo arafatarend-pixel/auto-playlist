@@ -281,5 +281,7 @@ http://mxonlive.xyz/live/xap/66179.m3u8?e=1791275465&token=25361b3c9ce7637b4a3a5
 http://mxonlive.xyz/live/xap/66189.m3u8?e=1791275465&token=df8f35f2980bb386d4c260e1b50d0ac582c0527e64b8f8b488b49442f73559a5
 #EXTINF:-1 tvg-id="zeeanmolcinema.in" tvg-name="IN | Zee Anmol Cinema" tvg-logo="https://static.epg.best/in/ZeeAnmolCinema.in.png" group-title="INDIAN | MOVIES",IN | Zee Anmol Cinema
 http://mxonlive.xyz/live/xap/66187.m3u8?e=1791275465&token=99fba3d00c144d5cbe9c467ab54c5f28862258302da2d609e9894f9997254b9e
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179556368000042_UECL26_MD5_FC_Kairat_Almaty_vs_Universitatea_Craiova_live_landscape_thumb.jpg" group-title="Live Events",FC Kairat Almaty vs Universitatea Craiova - MD 5 - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2018458/Footlive1012/ENG/master.m3u8?hdnea=exp=1796967793~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd59ad79ec2ccc16c2f9a5ab38db63efa1a649b47dc78abf2c11b7f995018da5
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg" group-title="Live Events",Chennaiyin FC vs Churchill Brothers FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796960631~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0a78be0e19a425a09b790087fa2226d118d08380b6f54d9cc2954f1220fc906a
+https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796967793~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd59ad79ec2ccc16c2f9a5ab38db63efa1a649b47dc78abf2c11b7f995018da5
