@@ -281,5 +281,5 @@ http://mxonlive.xyz/live/xap/66179.m3u8?e=1791275465&token=25361b3c9ce7637b4a3a5
 http://mxonlive.xyz/live/xap/66189.m3u8?e=1791275465&token=df8f35f2980bb386d4c260e1b50d0ac582c0527e64b8f8b488b49442f73559a5
 #EXTINF:-1 tvg-id="zeeanmolcinema.in" tvg-name="IN | Zee Anmol Cinema" tvg-logo="https://static.epg.best/in/ZeeAnmolCinema.in.png" group-title="INDIAN | MOVIES",IN | Zee Anmol Cinema
 http://mxonlive.xyz/live/xap/66187.m3u8?e=1791275465&token=99fba3d00c144d5cbe9c467ab54c5f28862258302da2d609e9894f9997254b9e
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="Live Events",UFC 335 - Oliveira vs Lopes
-https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/master.m3u8?hdnea=exp=1797183833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ea0688fed00a5dca4b568b3db289f67869a8eeba3327c864cd10cd59dee5299b
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg" group-title="Live Events",Indonesia vs Thailand - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797190944~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e55496d427ce5e8f04cd888cf80861a980c275bfec0bd07778c246f61677fad
